@@ -1,98 +1,49 @@
 # Md Asduzzaman Kiron — Academic Portfolio
 
-A single-file academic portfolio website for **Md Asduzzaman Kiron**, Lecturer in Economics at Varendra University, Rajshahi, Bangladesh.
+An academic portfolio website for **Md Asduzzaman Kiron**, Lecturer in Economics at [Varendra University](https://vu.edu.bd/), Rajshahi, Bangladesh.
 
-The whole site is one self-contained HTML file (`md-asduzzaman-kiron-portfolio.html`) — all photos and styles are embedded inside it, so there are no other files to manage. It works on desktop, mobile, dark mode, and print.
+> *A genuine Monotheist & Philanthropist, with ZERO interest in SMOKING & POLITICS — Author*
 
-**Powered by [ZenIT BD](https://zenitbd.com/)**
+## About
 
----
+Md Asduzzaman Kiron is a Lecturer in the Department of Economics at Varendra University, Rajshahi. His research focuses on agricultural economics and climate change, including farmers' climate-change perceptions and adaptation in Bangladesh.
 
-## How to push to GitHub and deploy (GitHub Pages — free)
+He holds an MSS in Economics (Thesis, 2022) and a BSS (Hons) in Economics (2021) from the University of Rajshahi, with Golden A+ in both SSC and HSC (Science).
 
-### Step 1: Create a repository on GitHub
+## Highlights
 
-1. Go to [github.com](https://github.com) and log in.
-2. Click the **+** button (top right) → **New repository**.
-3. Repository name: `kiron-portfolio` (or any name you like).
-4. Keep it **Public** (GitHub Pages needs a public repo on the free plan).
-5. Do **not** tick "Add a README file" — we will push our own.
-6. Click **Create repository**.
+- **ICCCAD Research Grant 2025** — supported by the Swedish International Development Cooperation Agency (SIDA)
+- **BDRCS Urban Fellowship 2024** — awarded by the International Federation of Red Cross (IFRC) and German Red Cross (GRC)
+- First-author Springer Nature paper on climate change and rice production in Bangladesh
+- Peer reviewer for six international journals, including Springer Nature, Taylor & Francis, and SAGE
+- Research Interest Score 82.5 and h-index 4 on ResearchGate
 
-### Step 2: Prepare the files on your computer
+## Research Interests
 
-Put these two files in one folder, for example `kiron-portfolio/`:
+- Agricultural economics
+- Climate change and adaptation
+- Farm profitability and efficiency
+- Health and development economics
+- Household consumption, savings, and financial inclusion
 
-```
-kiron-portfolio/
-├── index.html      ← rename md-asduzzaman-kiron-portfolio.html to index.html
-└── README.md       ← this file
-```
+## Academic Profiles
 
-> **Important:** GitHub Pages shows `index.html` as the homepage, so the main file **must** be renamed to `index.html`.
+- [Google Scholar](https://scholar.google.com/citations?user=JSEiocsAAAAJ&hl=en)
+- [ORCID](https://orcid.org/0009-0007-4571-8701)
+- [LinkedIn](https://www.linkedin.com/in/md-asduzzaman-kiron-b87349326/)
+- [Instagram](https://www.instagram.com/kiron_rames/)
+- [Facebook](https://www.facebook.com/asaduzzaman.kiron.92)
 
-### Step 3: Push with Git (terminal)
+## Contact
 
-Open a terminal inside the `kiron-portfolio` folder and run, one line at a time:
+- University email: [kiron@vu.edu.bd](mailto:kiron@vu.edu.bd)
+- Personal email: [kironrames0@gmail.com](mailto:kironrames0@gmail.com)
+- Department of Economics, Varendra University, Rajshahi Bypass Road, Chandrima, Paba, Rajshahi, Bangladesh
 
-```bash
-git init
-git add .
-git commit -m "Add Md Asduzzaman Kiron academic portfolio"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/kiron-portfolio.git
-git push -u origin main
-```
+## About This Website
 
-Replace `YOUR-USERNAME` with your GitHub username. If Git asks you to log in, follow the browser login it opens.
-
-**No terminal?** On the empty repository page, click **"uploading an existing file"**, then drag and drop `index.html` and `README.md`, and click **Commit changes**. That works too.
-
-### Step 4: Turn on GitHub Pages
-
-1. Open your repository on GitHub → **Settings** (top menu of the repo).
-2. In the left sidebar, click **Pages**.
-3. Under **Build and deployment → Source**, choose **Deploy from a branch**.
-4. Branch: **main**, folder: **/ (root)** → click **Save**.
-5. Wait 1–2 minutes, then refresh the Pages settings page. Your live link will appear:
-
-```
-https://YOUR-USERNAME.github.io/kiron-portfolio/
-```
-
-That link is permanent and free — share it with anyone.
-
-### Step 5: Updating the site later
-
-Whenever you get a new version of the HTML file:
-
-1. Rename it to `index.html` and replace the old one in your folder.
-2. Run:
-
-```bash
-git add .
-git commit -m "Update portfolio"
-git push
-```
-
-GitHub Pages updates automatically in 1–2 minutes. (If you see the old version, press `Ctrl + F5` to hard-refresh.)
+A single-file, fully responsive static website (desktop, mobile, dark mode, and print), presenting his profile, achievements, research, 16 publications with direct links to the papers, teaching, academic service, events, and certificates.
 
 ---
 
-## Optional: use your own domain later
-
-If you buy a domain (for example from Porkbun or Namecheap):
-
-1. Repo **Settings → Pages → Custom domain** → type your domain → **Save**.
-2. At your domain provider, add DNS records pointing to GitHub Pages:
-   - `A` records for the root domain: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-   - Or a `CNAME` record for `www` pointing to `YOUR-USERNAME.github.io`
-3. Tick **Enforce HTTPS** once it becomes available.
-
----
-
-## Notes
-
-- The HTML file is about 6 MB because all photos are embedded — that is normal and it still loads fine.
-- Do not rename or delete `index.html` in the repo, or the site will stop showing.
-- Profile data was compiled from the official Varendra University faculty profile, ResearchGate, Google Scholar, ORCID, and LinkedIn (verified December 2026). ResearchGate figures (RI Score, reads, citations, h-index) change over time.
+Powered by [ZenIT BD](https://zenitbd.com/)
